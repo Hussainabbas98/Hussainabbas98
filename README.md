@@ -102,15 +102,14 @@
 
 Open to **collaboration**, **freelance**, and **full-time opportunities**.
 
-<!-- Replace the links below with your own -->
 <p>
-  <a href="https://www.linkedin.com/in/your-profile">
+  <a href="https://www.linkedin.com/in/hussain-rizvi-05a603243/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:syedhussain1774@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=fff" />
   </a>
-  <a href="https://your-portfolio.com">
+  <a href="https://hussainabbas98.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=googlechrome&logoColor=fff" />
   </a>
 </p>
